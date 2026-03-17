@@ -1,0 +1,76 @@
+/* ============================================================
+   SCROLLING GALLERY FIX — Paste ke paling bawah style.css
+   ============================================================ */
+:root {
+  --total-items: 15;
+  --item-width: 220px;
+  --animation-duration: 40s;
+}
+
+.gallery-section {
+  background: #030608;
+  padding: 2rem 0;
+  overflow: hidden;
+}
+
+.scorlling {
+  width: 100%;
+  position: relative;
+  height: 170px;
+  overflow: hidden;
+  mask-image: linear-gradient(
+    to right,
+    rgba(0,0,0,0) 0%,
+    rgba(0,0,0,1) 10%,
+    rgba(0,0,0,1) 90%,
+    rgba(0,0,0,0) 100%
+  );
+  -webkit-mask-image: linear-gradient(
+    to right,
+    rgba(0,0,0,0) 0%,
+    rgba(0,0,0,1) 10%,
+    rgba(0,0,0,1) 90%,
+    rgba(0,0,0,0) 100%
+  );
+}
+
+.scorlling img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+@keyframes scrollleft {
+  0%   { left: calc(var(--item-width) * var(--total-items)); }
+  100% { left: calc(var(--item-width) * -1); }
+}
+
+.item {
+  width: var(--item-width);
+  height: 100%;
+  border-radius: 10px;
+  position: absolute;
+  overflow: hidden;
+  top: 0;
+  left: calc(var(--item-width) * var(--total-items));
+  animation: scrollleft var(--animation-duration) linear infinite;
+  border: 1px solid rgba(99,179,237,0.2);
+}
+
+/* Delay untuk setiap item agar tersebar merata */
+.item1  { animation-delay: calc(var(--animation-duration) / var(--total-items) * 0  * -1); }
+.item2  { animation-delay: calc(var(--animation-duration) / var(--total-items) * 1  * -1); }
+.item3  { animation-delay: calc(var(--animation-duration) / var(--total-items) * 2  * -1); }
+.item4  { animation-delay: calc(var(--animation-duration) / var(--total-items) * 3  * -1); }
+.item5  { animation-delay: calc(var(--animation-duration) / var(--total-items) * 4  * -1); }
+.item6  { animation-delay: calc(var(--animation-duration) / var(--total-items) * 5  * -1); }
+.item7  { animation-delay: calc(var(--animation-duration) / var(--total-items) * 6  * -1); }
+.item8  { animation-delay: calc(var(--animation-duration) / var(--total-items) * 7  * -1); }
+.item9  { animation-delay: calc(var(--animation-duration) / var(--total-items) * 8  * -1); }
+.item10 { animation-delay: calc(var(--animation-duration) / var(--total-items) * 9  * -1); }
+.item11 { animation-delay: calc(var(--animation-duration) / var(--total-items) * 10 * -1); }
+.item12 { animation-delay: calc(var(--animation-duration) / var(--total-items) * 11 * -1); }
+.item13 { animation-delay: calc(var(--animation-duration) / var(--total-items) * 12 * -1); }
+.item14 { animation-delay: calc(var(--animation-duration) / var(--total-items) * 13 * -1); }
+.item15 { animation-delay: calc(var(--animation-duration) / var(--total-items) * 14 * -1); }

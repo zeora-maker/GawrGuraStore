@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GawrGura Store — Sewa Bot WhatsApp</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Nunito:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="scrolling-fix.css" />
+</head>
+<body>
+
+  <!-- ===== CURSOR GLOW ===== -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="nav-logo-icon">🦈</span>
+      <span class="nav-logo-text"><span id="typing-text"></span></span>
+    </div>
+    <div class="nav-links">
+      <a href="#home" class="nav-link">Home</a>
+      <a href="#pricing" class="nav-link">Pricing</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </div>
+    <div class="nav-right">
+      <a href="#pricing" class="nav-cta">Order Sekarang</a>
+      <button class="nav-toggle" id="navToggle">☰</button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#home" onclick="closeMobileMenu()">Home</a>
+    <a href="#pricing" onclick="closeMobileMenu()">Pricing</a>
+    <a href="#about" onclick="closeMobileMenu()">About</a>
+    <a href="#contact" onclick="closeMobileMenu()">Contact</a>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-orb orb-1"></div>
+      <div class="hero-orb orb-2"></div>
+      <div class="hero-orb orb-3"></div>
+      <div class="hero-grid"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        🦈 Bot WhatsApp Premium
+      </div>
+      <h1 class="hero-title">
+        Kelola Grupmu<br/>
+        <span class="hero-title-accent">Lebih Cerdas</span><br/>
+        <span class="hero-title-sub">dengan GawrGura Bot</span>
+      </h1>
+      <p class="hero-desc">Auto-reply, anti-spam, games seru, dan fitur premium lainnya — aktif dalam hitungan menit. Langsung ke WhatsApp, no ribet!</p>
+      <div class="hero-btns">
+        <a href="#pricing" class="btn-primary">
+          <span>Lihat Paket</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#about" class="btn-secondary">Tentang Kami</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-num">500+</span>
+          <span class="stat-label">Grup Aktif</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">99%</span>
+          <span class="stat-label">Uptime</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">24/7</span>
+          <span class="stat-label">Support</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card-float">
+        <div class="float-card fc-1">
+          <span class="fc-icon">⚡</span>
+          <span class="fc-text">Aktivasi Instan</span>
+        </div>
+        <div class="float-card fc-2">
+          <span class="fc-icon">🛡️</span>
+          <span class="fc-text">Anti Spam</span>
+        </div>
+        <div class="float-card fc-3">
+          <span class="fc-icon">🎮</span>
+          <span class="fc-text">Mini Games</span>
+        </div>
+        <div class="float-card fc-4">
+          <span class="fc-icon">🤖</span>
+          <span class="fc-text">AI ChatBot</span>
+        </div>
+      </div>
+      <div class="hero-shark">🦈</div>
+    </div>
+  </section>
+
+  <!-- ===== SCROLLING GALLERY ===== -->
+  <section class="gallery-section">
+    <div class="scorlling">
+      <div class="item item1"><img src="https://i.pinimg.com/736x/93/29/05/932905c82d9d660ae3d67031b663d879.jpg" alt="" /></div>
+      <div class="item item2"><img src="https://i.pinimg.com/1200x/d2/67/99/d267996b4a9a044f877f20058a07065f.jpg" alt="" /></div>
+      <div class="item item3"><img src="https://i.pinimg.com/1200x/8f/f0/70/8ff070616bfd735c03d31040542590fb.jpg" alt="" /></div>
+      <div class="item item4"><img src="https://i.pinimg.com/736x/11/16/79/1116790fb36595d8da44ba09d4fd9c73.jpg" alt="" /></div>
+      <div class="item item5"><img src="https://i.pinimg.com/1200x/67/e1/f1/67e1f16566f0b182dc369d322da1f6cd.jpg" alt="" /></div>
+      <div class="item item6"><img src="https://i.pinimg.com/736x/97/0f/72/970f7209ac529a0354e5d3670bf5c3b2.jpg" alt="" /></div>
+      <div class="item item7"><img src="https://i.pinimg.com/736x/df/d8/04/dfd8041759b09b9977c94bd4826a4143.jpg" alt="" /></div>
+      <div class="item item8"><img src="https://i.pinimg.com/1200x/02/fd/07/02fd07d98234660a2b58a018562a29a7.jpg" alt="" /></div>
+      <div class="item item9"><img src="https://i.pinimg.com/1200x/04/2e/b8/042eb8076186baf09aa4df64faca73dc.jpg" alt="" /></div>
+      <div class="item item10"><img src="https://i.pinimg.com/1200x/15/ee/4c/15ee4c4abe4998d87c7f5d89e2b98250.jpg" alt="" /></div>
+      <div class="item item11"><img src="https://i.pinimg.com/1200x/56/29/ec/5629ec12e0ae25dcf066e917eb1ea2ce.jpg" alt="" /></div>
+      <div class="item item12"><img src="https://i.pinimg.com/736x/b3/5e/05/b35e0518445cd8c04976baee72ab54e8.jpg" alt="" /></div>
+      <div class="item item13"><img src="https://i.pinimg.com/originals/4d/7c/65/4d7c65292e4f90a8ad3985d8ccb34772.gif" alt="" /></div>
+      <div class="item item14"><img src="https://i.pinimg.com/originals/8f/09/ad/8f09adfc354005994d2ed39d83e46600.gif" alt="" /></div>
+      <div class="item item15"><img src="https://i.pinimg.com/originals/25/6b/ff/256bff7630b68cf9d0a90099ab4515de.gif" alt="" /></div>
+    </div>
+  </section>
+
+  <!-- ===== PRICING ===== -->
+  <section class="pricing" id="pricing">
+    <div class="section-header">
+      <span class="section-tag">💰 Pricing</span>
+      <h2 class="section-title">Pilih Paket Kamu</h2>
+      <p class="section-desc">Harga terjangkau, fitur lengkap. Order langsung via WhatsApp!</p>
+    </div>
+    <div class="pricing-grid">
+
+      <!-- Card 1 -->
+      <div class="neon-card-wrapper pricing-card" data-package="1bulan" data-price="15000" data-label="1 Bulan — Include Premium" data-display="Rp 15.105">
+        <div class="card-glow"></div>
+        <div class="card-darkBorderBg"></div>
+        <div class="card-white"></div>
+        <div class="card-border"></div>
+        <div class="card-content pricing-content">
+          <div class="pricing-badge-wrap"><span class="pricing-badge">Populer ⭐</span></div>
+          <div class="pricing-icon">⭐</div>
+          <h3 class="pricing-name">1 Bulan</h3>
+          <div class="pricing-duration">30 Hari</div>
+          <div class="pricing-price"><span class="price-rp">Rp</span><span class="price-num">15.000</span></div>
+          <ul class="pricing-features">
+            <li><span class="pf-check">✦</span> Include Premium</li>
+            <li><span class="pf-check">✦</span> Auto Reply Perintah</li>
+            <li><span class="pf-check">✦</span> Anti-Spam & Toxic Filter</li>
+            <li><span class="pf-check">✦</span> Welcome & Goodbye Member</li>
+            <li><span class="pf-check">✦</span> Support via WA</li>
+          </ul>
+          <button class="btn-order" onclick="selectPackage(this)">Order Sekarang</button>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="neon-card-wrapper pricing-card featured" data-package="2bulan" data-price="25000" data-label="2 Bulan — Lebih Hemat" data-display="Rp 25.175">
+        <div class="card-glow"></div>
+        <div class="card-darkBorderBg"></div>
+        <div class="card-white"></div>
+        <div class="card-border"></div>
+        <div class="card-content pricing-content">
+          <div class="pricing-badge-wrap"><span class="pricing-badge best">Best Value ✨</span></div>
+          <div class="pricing-icon">🚀</div>
+          <h3 class="pricing-name">2 Bulan</h3>
+          <div class="pricing-duration">60 Hari</div>
+          <div class="pricing-price"><span class="price-rp">Rp</span><span class="price-num">25.000</span></div>
+          <ul class="pricing-features">
+            <li><span class="pf-check">✦</span> Lebih Hemat</li>
+            <li><span class="pf-check">✦</span> Semua Fitur 1 Bulan</li>
+            <li><span class="pf-check">✦</span> Sticker Generator</li>
+            <li><span class="pf-check">✦</span> Downloader (IG, TikTok, YT)</li>
+            <li><span class="pf-check">✦</span> Priority Support</li>
+          </ul>
+          <button class="btn-order" onclick="selectPackage(this)">Order Sekarang</button>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="neon-card-wrapper pricing-card" data-package="3bulan" data-price="40000" data-label="3 Bulan — Paket Sultan" data-display="Rp 40.280">
+        <div class="card-glow"></div>
+        <div class="card-darkBorderBg"></div>
+        <div class="card-white"></div>
+        <div class="card-border"></div>
+        <div class="card-content pricing-content">
+          <div class="pricing-badge-wrap"><span class="pricing-badge">Sultan 👑</span></div>
+          <div class="pricing-icon">👑</div>
+          <h3 class="pricing-name">3 Bulan</h3>
+          <div class="pricing-duration">90 Hari</div>
+          <div class="pricing-price"><span class="price-rp">Rp</span><span class="price-num">40.000</span></div>
+          <ul class="pricing-features">
+            <li><span class="pf-check">✦</span> Paket Sultan</li>
+            <li><span class="pf-check">✦</span> Semua Fitur 2 Bulan</li>
+            <li><span class="pf-check">✦</span> Premium Semua Admin</li>
+            <li><span class="pf-check">✦</span> AI ChatBot GPT</li>
+            <li><span class="pf-check">✦</span> Dedicated Support</li>
+          </ul>
+          <button class="btn-order" onclick="selectPackage(this)">Order Sekarang</button>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="neon-card-wrapper pricing-card" data-package="premium" data-price="5000" data-label="Premium 1 Bulan" data-display="Rp 5.035">
+        <div class="card-glow"></div>
+        <div class="card-darkBorderBg"></div>
+        <div class="card-white"></div>
+        <div class="card-border"></div>
+        <div class="card-content pricing-content">
+          <div class="pricing-badge-wrap"><span class="pricing-badge">Spesial 💎</span></div>
+          <div class="pricing-icon">💎</div>
+          <h3 class="pricing-name">Premium</h3>
+          <div class="pricing-duration">1 Bulan</div>
+          <div class="pricing-price"><span class="price-rp">Rp</span><span class="price-num">5.000</span></div>
+          <ul class="pricing-features">
+            <li><span class="pf-check">✦</span> Akses Premium</li>
+            <li><span class="pf-check">✦</span> Fitur Eksklusif Member</li>
+            <li><span class="pf-check">✦</span> Support via WA</li>
+          </ul>
+          <button class="btn-order" onclick="selectPackage(this)">Order Sekarang</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about" id="about">
+    <div class="about-container">
+      <div class="about-visual">
+        <div class="about-card-main">
+          <div class="about-shark-big">🦈</div>
+          <div class="about-glow"></div>
+        </div>
+        <div class="about-float af-1">500+ Grup 🎉</div>
+        <div class="about-float af-2">24/7 Online ⚡</div>
+        <div class="about-float af-3">Est. 2024 ✨</div>
+      </div>
+      <div class="about-content">
+        <span class="section-tag">🦈 About Us</span>
+        <h2 class="section-title">Tentang GawrGura Store</h2>
+        <p class="about-desc">GawrGura Store adalah layanan sewa bot WhatsApp terpercaya yang hadir untuk membantu kamu mengelola grup dengan lebih mudah dan menyenangkan.</p>
+        <p class="about-desc">Dikelola oleh tim yang berpengalaman, kami berkomitmen memberikan layanan terbaik dengan uptime tinggi dan support responsif 24/7.</p>
+        <div class="about-features">
+          <div class="af-item">
+            <span class="af-icon">⚡</span>
+            <div>
+              <strong>Aktivasi Cepat</strong>
+              <p>Bot aktif dalam 5 menit setelah konfirmasi pembayaran</p>
+            </div>
+          </div>
+          <div class="af-item">
+            <span class="af-icon">🛡️</span>
+            <div>
+              <strong>Aman & Terpercaya</strong>
+              <p>Sudah dipercaya 500+ grup di seluruh Indonesia</p>
+            </div>
+          </div>
+          <div class="af-item">
+            <span class="af-icon">💬</span>
+            <div>
+              <strong>Support Responsif</strong>
+              <p>Tim kami siap membantu kamu kapanpun dibutuhkan</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOW IT WORKS ===== -->
+  <section class="how-it-works">
+    <div class="section-header">
+      <span class="section-tag">📋 Cara Kerja</span>
+      <h2 class="section-title">Mudah dalam 4 Langkah</h2>
+    </div>
+    <div class="steps-grid">
+      <div class="step-card">
+        <div class="step-num">01</div>
+        <div class="step-icon">📦</div>
+        <h4>Pilih Paket</h4>
+        <p>Pilih durasi sewa yang sesuai kebutuhanmu</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">02</div>
+        <div class="step-icon">📝</div>
+        <h4>Isi Form</h4>
+        <p>Masukkan nama, nomor WA, dan link grup kamu</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">03</div>
+        <div class="step-icon">💬</div>
+        <h4>Konfirmasi WA</h4>
+        <p>Kirim pesan otomatis ke owner untuk konfirmasi</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">04</div>
+        <div class="step-icon">🤖</div>
+        <h4>Bot Aktif!</h4>
+        <p>Bot dipasang di grupmu dalam 5 menit</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact" id="contact">
+    <div class="section-header">
+      <span class="section-tag">📱 Contact Us</span>
+      <h2 class="section-title">Hubungi Kami</h2>
+      <p class="section-desc">Ada pertanyaan? Kami siap membantu kamu!</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <div class="contact-icon">💬</div>
+        <h4>WhatsApp</h4>
+        <p>Chat langsung dengan owner untuk pertanyaan & order</p>
+        <a href="https://wa.me/62895411165811" target="_blank" class="btn-send-wa">
+          <div class="svg-wrapper-1">
+            <div class="svg-wrapper">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+                <path fill="none" d="M0 0h24v24H0z"></path>
+                <path fill="currentColor" d="M1.946 9.315c-.522-.174-.527-.455.01-.634l19.087-6.362c.529-.176.832.12.684.638l-5.454 19.086c-.15.529-.455.547-.679.045L12 14l6-8-8 6-8.054-2.685z"></path>
+              </svg>
+            </div>
+          </div>
+          <span>Chat Owner</span>
+        </a>
+      </div>
+      <div class="contact-card">
+        <div class="contact-icon">⏰</div>
+        <h4>Jam Operasional</h4>
+        <p>Senin – Minggu<br/>08.00 – 23.00 WIB</p>
+        <span class="contact-status"><span class="status-dot"></span> Online Sekarang</span>
+      </div>
+      <div class="contact-card">
+        <div class="contact-icon">🎬</div>
+        <h4>Preview Bot</h4>
+        <p>Tonton video demo fitur-fitur keren GawrGura Bot!</p>
+        <button class="btn-watch" onclick="openVideoModal()">Watch</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <span class="footer-logo">🦈 GawrGura Store</span>
+        <p>Bot WhatsApp premium terpercaya untuk komunitas Indonesia 🇮🇩</p>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 GawrGura Store. Made with 💙 by Zea</p>
+    </div>
+  </footer>
+
+  <!-- ===== ORDER MODAL ===== -->
+  <div class="modal-overlay" id="orderModal">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal()">✕</button>
+      <div class="modal-header">
+        <div class="modal-icon">🦈</div>
+        <h3 class="modal-title">Form Order Bot</h3>
+        <p class="modal-subtitle">Isi data dengan benar untuk proses aktivasi cepat</p>
+      </div>
+      <div class="selected-pkg" id="selectedPkg">
+        <span>Paket:</span>
+        <strong id="selectedPkgName">—</strong>
+      </div>
+      <form id="orderForm" class="order-form">
+        <!-- Glitch Input: Nama -->
+        <div class="form-group">
+          <label class="form-label-top">👤 Nama Lengkap</label>
+          <div class="glitch-input-wrapper">
+            <div class="input-container">
+              <input type="text" id="nama" class="holo-input" placeholder=" " required />
+              <label for="nama" class="input-label" data-text="NAMA_LENGKAP">NAMA_LENGKAP</label>
+              <div class="input-border"></div>
+              <div class="input-scanline"></div>
+              <div class="input-glow"></div>
+              <div class="input-data-stream">
+                <div class="stream-bar" style="--i:0"></div><div class="stream-bar" style="--i:1"></div>
+                <div class="stream-bar" style="--i:2"></div><div class="stream-bar" style="--i:3"></div>
+                <div class="stream-bar" style="--i:4"></div><div class="stream-bar" style="--i:5"></div>
+                <div class="stream-bar" style="--i:6"></div><div class="stream-bar" style="--i:7"></div>
+                <div class="stream-bar" style="--i:8"></div><div class="stream-bar" style="--i:9"></div>
+              </div>
+              <div class="input-corners">
+                <div class="corner corner-tl"></div><div class="corner corner-tr"></div>
+                <div class="corner corner-bl"></div><div class="corner corner-br"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Glitch Input: WA -->
+        <div class="form-group">
+          <label class="form-label-top">📱 Nomor WhatsApp</label>
+          <div class="glitch-input-wrapper">
+            <div class="input-container">
+              <input type="tel" id="whatsapp" class="holo-input" placeholder=" " required />
+              <label for="whatsapp" class="input-label" data-text="NOMOR_WA">NOMOR_WA</label>
+              <div class="input-border"></div>
+              <div class="input-scanline"></div>
+              <div class="input-glow"></div>
+              <div class="input-data-stream">
+                <div class="stream-bar" style="--i:0"></div><div class="stream-bar" style="--i:1"></div>
+                <div class="stream-bar" style="--i:2"></div><div class="stream-bar" style="--i:3"></div>
+                <div class="stream-bar" style="--i:4"></div><div class="stream-bar" style="--i:5"></div>
+                <div class="stream-bar" style="--i:6"></div><div class="stream-bar" style="--i:7"></div>
+                <div class="stream-bar" style="--i:8"></div><div class="stream-bar" style="--i:9"></div>
+              </div>
+              <div class="input-corners">
+                <div class="corner corner-tl"></div><div class="corner corner-tr"></div>
+                <div class="corner corner-bl"></div><div class="corner corner-br"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Glitch Input: Link GC -->
+        <div class="form-group">
+          <label class="form-label-top">🔗 Link Invite Group WA</label>
+          <div class="glitch-input-wrapper">
+            <div class="input-container">
+              <input type="url" id="linkGroup" class="holo-input" placeholder=" " required />
+              <label for="linkGroup" class="input-label" data-text="LINK_GROUP_WA">LINK_GROUP_WA</label>
+              <div class="input-border"></div>
+              <div class="input-scanline"></div>
+              <div class="input-glow"></div>
+              <div class="input-data-stream">
+                <div class="stream-bar" style="--i:0"></div><div class="stream-bar" style="--i:1"></div>
+                <div class="stream-bar" style="--i:2"></div><div class="stream-bar" style="--i:3"></div>
+                <div class="stream-bar" style="--i:4"></div><div class="stream-bar" style="--i:5"></div>
+                <div class="stream-bar" style="--i:6"></div><div class="stream-bar" style="--i:7"></div>
+                <div class="stream-bar" style="--i:8"></div><div class="stream-bar" style="--i:9"></div>
+              </div>
+              <div class="input-corners">
+                <div class="corner corner-tl"></div><div class="corner corner-tr"></div>
+                <div class="corner corner-bl"></div><div class="corner corner-br"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label-top">📦 Pilihan Paket</label>
+          <div class="radio-group">
+            <label class="radio-opt">
+              <input type="radio" name="paket" value="1bulan" data-price="15000" data-label="1 Bulan — Include Premium" data-display="Rp 15.105" />
+              <span class="ro-content"><span class="ro-name">⭐ 1 Bulan</span><span class="ro-detail">Include Premium — Rp 15.000</span></span>
+            </label>
+            <label class="radio-opt">
+              <input type="radio" name="paket" value="2bulan" data-price="25000" data-label="2 Bulan — Lebih Hemat" data-display="Rp 25.175" />
+              <span class="ro-content"><span class="ro-name">🚀 2 Bulan</span><span class="ro-detail">Lebih Hemat — Rp 25.000</span></span>
+            </label>
+            <label class="radio-opt">
+              <input type="radio" name="paket" value="3bulan" data-price="40000" data-label="3 Bulan — Paket Sultan" data-display="Rp 40.280" />
+              <span class="ro-content"><span class="ro-name">👑 3 Bulan</span><span class="ro-detail">Paket Sultan — Rp 40.000</span></span>
+            </label>
+            <label class="radio-opt">
+              <input type="radio" name="paket" value="premium" data-price="5000" data-label="Premium 1 Bulan" data-display="Rp 5.035" />
+              <span class="ro-content"><span class="ro-name">💎 Premium</span><span class="ro-detail">1 Bulan — Rp 5.000</span></span>
+            </label>
+          </div>
+        </div>
+        <button type="submit" class="btn-submit" id="btnSubmit">
+          <div class="svg-wrapper-1">
+            <div class="svg-wrapper">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+                <path fill="none" d="M0 0h24v24H0z"></path>
+                <path fill="currentColor" d="M1.946 9.315c-.522-.174-.527-.455.01-.634l19.087-6.362c.529-.176.832.12.684.638l-5.454 19.086c-.15.529-.455.547-.679.045L12 14l6-8-8 6-8.054-2.685z"></path>
+              </svg>
+            </div>
+          </div>
+          <span>Kirim via WhatsApp</span>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===== SUCCESS MODAL ===== -->
+  <div class="modal-overlay" id="successModal">
+    <div class="modal-box success-box">
+      <div class="success-anim">
+        <div class="success-ring"></div>
+        <div class="success-check">✓</div>
+      </div>
+      <h3 class="success-title">Order Terkirim! 🎉</h3>
+      <p class="success-desc">WhatsApp terbuka otomatis — kirim pesan ke Owner untuk konfirmasi!</p>
+      <div class="success-details" id="successDetails"></div>
+      <button class="btn-close-success" onclick="closeSuccessModal()">Kembali ke Beranda</button>
+    </div>
+  </div>
+
+  <!-- ===== VIDEO MODAL ===== -->
+  <div class="modal-overlay" id="videoModal">
+    <div class="modal-box video-modal-box">
+      <button class="modal-close" onclick="closeVideoModal()">✕</button>
+      <h3 class="modal-title" style="margin-bottom:1rem;">🎬 Preview GawrGura Bot</h3>
+      <div class="video-container">
+        <iframe id="ytVideo" src="" title="GawrGura Bot Preview"
+          frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope"
+          allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+  <script>
+    // ===== TYPING EFFECT =====
+    const typingWords = ['GawrGura', 'Zea Store', 'Bot WA'];
+    let wIdx = 0, cIdx = 0, deleting = false;
+    function typeIt() {
+      const el = document.getElementById('typing-text');
+      const word = typingWords[wIdx];
+      el.textContent = deleting ? word.substring(0, cIdx--) : word.substring(0, cIdx++);
+      if (!deleting && cIdx > word.length) { deleting = true; setTimeout(typeIt, 2000); return; }
+      if (deleting && cIdx < 0) { deleting = false; wIdx = (wIdx + 1) % typingWords.length; setTimeout(typeIt, 400); return; }
+      setTimeout(typeIt, deleting ? 60 : 110);
+    }
+    window.addEventListener('load', () => setTimeout(typeIt, 500));
+
+    // ===== NAVBAR SCROLL =====
+    window.addEventListener('scroll', () => {
+      document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 50);
+    });
+
+    // ===== MOBILE MENU =====
+    document.getElementById('navToggle').addEventListener('click', () => {
+      document.getElementById('mobileMenu').classList.toggle('active');
+    });
+    function closeMobileMenu() {
+      document.getElementById('mobileMenu').classList.remove('active');
+    }
+
+    // ===== CURSOR GLOW =====
+    document.addEventListener('mousemove', (e) => {
+      const glow = document.getElementById('cursorGlow');
+      glow.style.left = e.clientX + 'px';
+      glow.style.top  = e.clientY + 'px';
+    });
+
+    // ===== SMOOTH SCROLL =====
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) target.scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+    // ===== VIDEO MODAL =====
+    function openVideoModal() {
+      document.getElementById('ytVideo').src = 'https://www.youtube.com/embed/4V0aAWdLEUE?autoplay=1';
+      document.getElementById('videoModal').classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeVideoModal() {
+      document.getElementById('ytVideo').src = '';
+      document.getElementById('videoModal').classList.remove('active');
+      document.body.style.overflow = '';
+    }
+    document.getElementById('videoModal').addEventListener('click', function(e) {
+      if (e.target === this) closeVideoModal();
+    });
+  </script>
+</body>
+</html>
